@@ -1,0 +1,7 @@
+Tóm tắt quy trình:
+
+Bước 1: Tải file .exe từ trang web chính thức.
+
+Bước 2: Chạy file cài đặt → chọn tùy chọn → hoàn tất cài.
+
+Bước 3: Mở Settings → Apps → Apps & Features → Uninstall để gỡ bỏ.

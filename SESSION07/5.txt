@@ -1,0 +1,25 @@
+1. Cài đặt phần mềm
+
+Tải Notepad++ từ trang chính thức.
+
+Chạy file .exe → Next → Install → Finish.
+
+2. Gỡ bỏ phần mềm qua Apps & Features
+
+Mở Settings → Apps → Installed apps (Apps & Features).
+
+Tìm Notepad++ → chọn Uninstall.
+
+Xác nhận và làm theo hướng dẫn của trình gỡ cài đặt.
+
+3. Dọn dẹp dữ liệu thừa
+
+Kiểm tra thư mục C:\Program Files\Notepad++, nếu còn thì xóa.
+
+Xóa lối tắt trên Desktop/Start Menu.
+
+(Tùy chọn) dùng Disk Cleanup để loại bỏ file tạm.
+
+4. Kết luận
+
+Phần mềm được gỡ bỏ hoàn toàn, không để lại dữ liệu thừa, đảm bảo hệ thống gọn gàng và hiệu quả hơn.

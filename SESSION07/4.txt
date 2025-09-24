@@ -1,0 +1,35 @@
+1. Cách tạo lối tắt
+
+Chuột phải → Send to → Desktop (create shortcut).
+
+Hoặc New → Shortcut → chọn đường dẫn → Finish.
+
+2. Thực hành
+
+Đã tạo 5 lối tắt:
+
+Notepad++
+
+Microsoft Word
+
+Thư mục Tài liệu học tập
+
+Thư mục Bài tập CNTT04
+
+Tệp Báo cáo.docx
+
+3. Quản lý
+
+Nhóm theo loại (ứng dụng, thư mục, tệp).
+
+Đặt tên rõ ràng.
+
+Sắp xếp gọn gàng theo lưới hoặc gom vào thư mục.
+
+4. Lợi ích
+
+Truy cập nhanh, tiết kiệm thời gian.
+
+Tăng hiệu suất làm việc.
+
+Desktop gọn gàng, dễ tìm kiếm.

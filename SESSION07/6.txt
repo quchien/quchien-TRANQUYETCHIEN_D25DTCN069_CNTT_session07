@@ -1,0 +1,23 @@
+1. Mở và kiểm tra Task Manager
+
+Nhấn Ctrl + Shift + Esc để mở Task Manager.
+
+Kiểm tra các tab:
+
+Processes: hiển thị ứng dụng và tiến trình đang chạy.
+
+Performance: theo dõi CPU, RAM, ổ đĩa, mạng.
+
+Startup: quản lý ứng dụng khởi động cùng Windows.
+
+2. Kết thúc tiến trình
+
+Chọn tiến trình không cần thiết (ví dụ: ứng dụng chạy ngầm chiếm nhiều RAM).
+
+Nhấn End Task để dừng.
+
+Quan sát hiệu suất CPU/RAM thay đổi trong tab Performance.
+
+3. Kết luận
+
+Task Manager giúp giám sát và tối ưu tài nguyên hệ thống. Việc kết thúc tiến trình thừa cải thiện hiệu suất và đảm bảo máy hoạt động mượt hơn.

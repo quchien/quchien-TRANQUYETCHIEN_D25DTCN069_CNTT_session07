@@ -1,0 +1,45 @@
+1. Tạo tệp tin
+
+Tạo 3 tệp tin trong thư mục Documents:
+
+file1.txt (ghi chú học tập)
+
+file2.docx (báo cáo ngắn)
+
+file3.png (hình minh họa)
+
+2. Sao chép tệp tin
+
+Chuột phải vào file1.txt → Copy.
+
+Dán vào thư mục Desktop\TestFolder.
+
+Kiểm tra: bản sao ở Desktop\TestFolder, bản gốc vẫn ở Documents.
+
+3. Di chuyển tệp tin
+
+Chuột phải vào file2.docx → Cut.
+
+Dán vào thư mục Desktop\TestFolder.
+
+Kết quả: file2 chỉ còn ở thư mục mới.
+
+4. Xóa và khôi phục tệp tin
+
+Chuột phải vào file3.png → Delete.
+
+File vào Recycle Bin.
+
+Mở Recycle Bin → chọn file3 → Restore.
+
+File trở lại vị trí ban đầu.
+
+5. Lợi ích
+
+Sao chép: giữ nhiều bản dự phòng.
+
+Di chuyển: tổ chức lại dữ liệu khoa học.
+
+Xóa + Recycle Bin: quản lý bộ nhớ an toàn, tránh mất dữ liệu ngoài ý muốn.
+
+Tổ chức tệp tin gọn gàng giúp dễ tìm kiếm, tiết kiệm thời gian và tăng hiệu quả làm việc.

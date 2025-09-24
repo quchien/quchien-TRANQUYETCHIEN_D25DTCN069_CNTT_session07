@@ -1,0 +1,29 @@
+1. Quản lý bộ nhớ
+
+Chức năng: Cấp phát, thu hồi và bảo vệ vùng nhớ cho tiến trình.
+
+Ví dụ: Windows dùng page file (swap), Linux dùng swap partition.
+
+2. Quản lý thiết bị nhập/xuất (I/O)
+
+Chức năng: Điều phối giao tiếp với thiết bị qua driver, ngắt, DMA, buffer.
+
+Ví dụ: Khi cắm USB, hệ điều hành nạp driver và mount thiết bị.
+
+3. Giao diện người dùng (UI)
+
+Chức năng: Cung cấp CLI (dòng lệnh) và GUI (đồ họa) để người dùng thao tác.
+
+Ví dụ: Windows Explorer (GUI), Linux Terminal (CLI).
+
+4. Quản lý hệ thống tệp
+
+Chức năng: Tổ chức, lưu trữ, truy xuất và bảo vệ dữ liệu trên đĩa.
+
+Ví dụ: Windows dùng NTFS, Linux dùng ext4, macOS dùng APFS.
+
+5. Quản lý tiến trình
+
+Chức năng: Tạo, lên lịch, đồng bộ, và hủy tiến trình; tối ưu CPU.
+
+Ví dụ: Linux dùng CFS scheduler, Windows hiển thị tiến trình trong Task Manager.

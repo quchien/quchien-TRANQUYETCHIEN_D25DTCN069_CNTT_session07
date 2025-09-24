@@ -1,0 +1,47 @@
+1. Tạo cấu trúc thư mục và tệp
+
+Trên Desktop, tạo thư mục Projects.
+
+Trong Projects, tạo 3 thư mục con: Images, Documents, Code.
+
+Tạo 3 tệp trong mỗi thư mục:
+
+Images: img1.jpg, img2.png, banner.gif.
+
+Documents: note.txt, report.docx, data.pdf.
+
+Code: main.cpp, index.html, script.py.
+
+2. Sao chép và di chuyển tệp
+
+Sao chép img1.jpg từ Images → Documents (bản gốc vẫn còn trong Images).
+
+Di chuyển report.docx từ Documents → Code (chỉ còn ở Code).
+
+Kết quả: tệp được sắp xếp rõ ràng, không trùng lặp.
+
+3. Tìm và xóa tệp không cần thiết
+
+Mở File Explorer → nhập *.bak hoặc *.log vào thanh tìm kiếm.
+
+Xóa các tệp không cần thiết này → vào Recycle Bin → Empty Recycle Bin.
+
+4. Tạo và sử dụng shortcut
+
+Chuột phải vào thư mục Projects → Send to → Desktop (create shortcut).
+
+Chọn tệp main.cpp trong Code → Create shortcut → kéo shortcut ra Taskbar để truy cập nhanh.
+
+5. Dọn dẹp ổ đĩa
+
+Mở Disk Cleanup (gõ vào Start Menu).
+
+Chọn ổ đĩa C: → nhấn OK.
+
+Tick chọn: Temporary files, System files, Recycle Bin.
+
+Nhấn Clean up system files → OK để giải phóng dung lượng.
+
+6. Kết luận
+
+Việc tạo cấu trúc thư mục hợp lý, sao chép/di chuyển khoa học, xóa file rác, dùng shortcut và dọn ổ đĩa giúp hệ thống gọn gàng, dễ quản lý, tăng tốc và tiết kiệm thời gian khi làm việc.
